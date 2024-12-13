@@ -1,0 +1,763 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2CFADBDC-EE40-4484-94D0-62A90206209E}</ProjectGuid>
+    <ProjectName>Esoterica.Engine.Runtime</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\PropertySheets\Esoterica.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\PropertySheets\Esoterica.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\PropertySheets\Esoterica.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemGroup>
+    <ClCompile Include="AI\Systems\WorldSystem_AIManager.cpp" />
+    <ClCompile Include="Animation\AnimationBlender.cpp" />
+    <ClCompile Include="Animation\AnimationBoneMask.cpp" />
+    <ClCompile Include="Animation\AnimationClip.cpp" />
+    <ClCompile Include="Animation\AnimationEvent.cpp" />
+    <ClCompile Include="Animation\AnimationFrameTime.cpp" />
+    <ClCompile Include="Animation\AnimationPose.cpp" />
+    <ClCompile Include="Animation\AnimationRootMotion.cpp" />
+    <ClCompile Include="Animation\AnimationSkeleton.cpp" />
+    <ClCompile Include="Animation\AnimationSyncTrack.cpp" />
+    <ClCompile Include="Animation\AnimationTarget.cpp" />
+    <ClCompile Include="Animation\Components\Component_AnimationClipPlayer.cpp" />
+    <ClCompile Include="Animation\Components\Component_AnimationGraph.cpp" />
+    <ClCompile Include="Animation\Events\AnimationEvent_Transition.cpp" />
+    <ClCompile Include="Animation\DebugViews\DebugView_Animation.cpp" />
+    <ClCompile Include="Animation\Events\AnimationEvent_Foot.cpp" />
+    <ClCompile Include="Animation\Events\AnimationEvent_Warp.cpp" />
+    <ClCompile Include="Animation\AnimationDebug.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Recording.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IK.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend2D.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TargetWarp.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SimulatedRagdoll.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ChildGraph.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ExternalGraph.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Context.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Controller.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_SampledEvents.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Instance.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Node.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Definition.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_RootMotionDebugger.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_AnimationClip.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend1D.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_BoneMasks.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Bools.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_CachedValues.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ConstValues.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Events.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Floats.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IDs.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Layers.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Parameters.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Passthrough.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Pose.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_PoweredRagdoll.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_RootMotionOverride.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Selector.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SpeedScale.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_State.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateConditions.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateMachine.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Targets.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Transition.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Vectors.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_OrientationWarp.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_ValueTypes.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TwoBoneIK.cpp" />
+    <ClCompile Include="Animation\IK\IKRig.cpp" />
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_AnimationClip.cpp" />
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_AnimationGraph.cpp" />
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_AnimationSkeleton.cpp" />
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_IKRig.cpp" />
+    <ClCompile Include="Animation\Systems\EntitySystem_Animation.cpp" />
+    <ClCompile Include="Animation\Systems\WorldSystem_Animation.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Animation_Task.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Animation_TaskPosePool.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Animation_TaskSystem.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Animation_TaskSerializer.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_TwoBoneIK.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_IK.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_Blend.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_CachedPose.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_DefaultPose.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_Ragdoll.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_Sample.cpp" />
+    <ClCompile Include="Camera\Components\Component_Camera.cpp" />
+    <ClCompile Include="Camera\Components\Component_DebugCamera.cpp" />
+    <ClCompile Include="Camera\Components\Component_FreeLookCamera.cpp" />
+    <ClCompile Include="Camera\Components\Component_OrbitCamera.cpp" />
+    <ClCompile Include="Camera\Systems\WorldSystem_CameraManager.cpp" />
+    <ClCompile Include="Camera\Systems\EntitySystem_DebugCameraController.cpp" />
+    <ClCompile Include="DebugViews\DebugView.cpp" />
+    <ClCompile Include="Engine.cpp" />
+    <ClCompile Include="Entity\EntityLog.cpp" />
+    <ClCompile Include="Entity\EntityIDs.cpp" />
+    <ClCompile Include="Entity\Systems\WorldSystem_EntityCollectionSpawner.cpp" />
+    <ClCompile Include="Input\GameInput.cpp" />
+    <ClCompile Include="Input\GameInputUpdaters.cpp" />
+    <ClCompile Include="Physics\Debug\PhysicsDebugRenderer.cpp" />
+    <ClCompile Include="Physics\Physics.cpp" />
+    <ClCompile Include="Physics\PhysicsMaterial.cpp" />
+    <ClCompile Include="Physics\PhysicsQuery.cpp" />
+    <ClCompile Include="Physics\ResourceLoaders\ResourceLoader_PhysicsMaterialDatabase.cpp" />
+    <ClCompile Include="Console\Console.cpp" />
+    <ClCompile Include="Render\RenderingSystem.cpp" />
+    <ClCompile Include="ThirdParty\RKIK\rkmath.cpp" />
+    <ClCompile Include="ThirdParty\RKIK\rksolver.cpp" />
+    <ClCompile Include="Volumes\Components\Component_Volumes.cpp" />
+    <ClCompile Include="Camera\DebugViews\DebugView_Camera.cpp" />
+    <ClCompile Include="Entity\DebugViews\DebugView_EntityWorld.cpp" />
+    <ClCompile Include="Input\Debug\DebugView_Input.cpp" />
+    <ClCompile Include="DebugViews\DebugView_Resource.cpp" />
+    <ClCompile Include="DebugViews\DebugView_System.cpp" />
+    <ClCompile Include="Entity\Entity.cpp" />
+    <ClCompile Include="Entity\EntityComponent.cpp" />
+    <ClCompile Include="Entity\EntityDescriptors.cpp" />
+    <ClCompile Include="Entity\EntityMap.cpp" />
+    <ClCompile Include="Entity\EntitySpatialComponent.cpp" />
+    <ClCompile Include="Entity\EntityWorld.cpp" />
+    <ClCompile Include="Entity\EntityWorldManager.cpp" />
+    <ClCompile Include="Entity\EntityWorldSystem.cpp" />
+    <ClCompile Include="Entity\EntityWorldUpdateContext.cpp" />
+    <ClCompile Include="Navmesh\DebugViews\DebugView_Navmesh.cpp" />
+    <ClCompile Include="Navmesh\NavmeshData.cpp" />
+    <ClCompile Include="Navmesh\NavPower.cpp" />
+    <ClCompile Include="Navmesh\ResourceLoaders\ResourceLoader_Navmesh.cpp" />
+    <ClCompile Include="Navmesh\Systems\WorldSystem_Navmesh.cpp" />
+    <ClCompile Include="Physics\Components\Component_PhysicsBox.cpp" />
+    <ClCompile Include="Physics\Components\Component_PhysicsCapsule.cpp" />
+    <ClCompile Include="Physics\Components\Component_PhysicsCharacter.cpp" />
+    <ClCompile Include="Physics\Components\Component_PhysicsCollisionMesh.cpp" />
+    <ClCompile Include="Physics\Components\Component_PhysicsShape.cpp" />
+    <ClCompile Include="Physics\Components\Component_PhysicsSphere.cpp" />
+    <ClCompile Include="Physics\Debug\DebugView_Physics.cpp" />
+    <ClCompile Include="Physics\PhysicsCollisionMesh.cpp" />
+    <ClCompile Include="Physics\PhysicsRagdoll.cpp" />
+    <ClCompile Include="Physics\PhysicsWorld.cpp" />
+    <ClCompile Include="Physics\ResourceLoaders\ResourceLoader_PhysicsCollisionMesh.cpp" />
+    <ClCompile Include="Physics\ResourceLoaders\ResourceLoader_PhysicsRagdoll.cpp" />
+    <ClCompile Include="Physics\Systems\WorldSystem_Physics.cpp" />
+    <ClCompile Include="Player\Systems\WorldSystem_PlayerManager.cpp" />
+    <ClCompile Include="Render\Components\Component_RenderMesh.cpp" />
+    <ClCompile Include="Render\Components\Component_SkeletalMesh.cpp" />
+    <ClCompile Include="Render\Components\Component_StaticMesh.cpp" />
+    <ClCompile Include="Render\DebugViews\DebugView_Render.cpp" />
+    <ClCompile Include="Render\Material\RenderMaterial.cpp" />
+    <ClCompile Include="Render\Mesh\RenderMesh.cpp" />
+    <ClCompile Include="Render\Mesh\SkeletalMesh.cpp" />
+    <ClCompile Include="Render\Mesh\StaticMesh.cpp" />
+    <ClCompile Include="Render\RendererRegistry.cpp" />
+    <ClCompile Include="Render\Renderers\DebugRenderer.cpp" />
+    <ClCompile Include="Render\Renderers\DebugRenderStates.cpp" />
+    <ClCompile Include="Render\Renderers\ImguiRenderer.cpp" />
+    <ClCompile Include="Render\Renderers\WorldRenderer.cpp" />
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderMaterial.cpp" />
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderMesh.cpp" />
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderShader.cpp" />
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderTexture.cpp" />
+    <ClCompile Include="Render\Systems\WorldSystem_Renderer.cpp" />
+    <ClCompile Include="Entity\ResourceLoaders\ResourceLoader_EntityCollection.cpp" />
+    <ClCompile Include="ToolsUI\EngineDebugUI.cpp" />
+    <ClCompile Include="_Module\EngineModule.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AI\Components\Component_AI.h" />
+    <ClInclude Include="AI\Components\Component_AISpawn.h" />
+    <ClInclude Include="AI\Systems\WorldSystem_AIManager.h" />
+    <ClInclude Include="Animation\AnimationBlender.h" />
+    <ClInclude Include="Animation\AnimationBoneMask.h" />
+    <ClInclude Include="Animation\AnimationClip.h" />
+    <ClInclude Include="Animation\AnimationEvent.h" />
+    <ClInclude Include="Animation\AnimationFrameTime.h" />
+    <ClInclude Include="Animation\AnimationPose.h" />
+    <ClInclude Include="Animation\AnimationRootMotion.h" />
+    <ClInclude Include="Animation\AnimationSkeleton.h" />
+    <ClInclude Include="Animation\AnimationSyncTrack.h" />
+    <ClInclude Include="Animation\AnimationTarget.h" />
+    <ClInclude Include="Animation\Components\Component_AnimationClipPlayer.h" />
+    <ClInclude Include="Animation\Components\Component_AnimationGraph.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_SnapToFrame.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_RootMotion.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_Transition.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_Ragdoll.h" />
+    <ClInclude Include="Animation\DebugViews\DebugView_Animation.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_Foot.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_ID.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_Warp.h" />
+    <ClInclude Include="Animation\AnimationDebug.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_LayerData.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Recording.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IK.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend2D.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TargetWarp.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SimulatedRagdoll.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ChildGraph.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ExternalGraph.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Context.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Controller.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_SampledEvents.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Instance.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Node.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Definition.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_RootMotionDebugger.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_AnimationClip.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend1D.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_BoneMasks.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Bools.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_CachedValues.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ConstValues.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Events.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Floats.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IDs.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Layers.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Parameters.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Passthrough.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Pose.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_PoweredRagdoll.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_RootMotionOverride.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Selector.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SpeedScale.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_State.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateConditions.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateMachine.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Targets.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Transition.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Vectors.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_OrientationWarp.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_ValueTypes.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TwoBoneIK.h" />
+    <ClInclude Include="Animation\IK\IKRig.h" />
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_AnimationClip.h" />
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_AnimationGraph.h" />
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_AnimationSkeleton.h" />
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_IKRig.h" />
+    <ClInclude Include="Animation\Systems\EntitySystem_Animation.h" />
+    <ClInclude Include="Animation\Systems\WorldSystem_Animation.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_DataSet.h" />
+    <ClInclude Include="Animation\TaskSystem\Animation_Task.h" />
+    <ClInclude Include="Animation\TaskSystem\Animation_TaskPosePool.h" />
+    <ClInclude Include="Animation\TaskSystem\Animation_TaskSystem.h" />
+    <ClInclude Include="Animation\TaskSystem\Animation_TaskSerializer.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_TwoBoneIK.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_IK.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_Blend.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_CachedPose.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_DefaultPose.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_Ragdoll.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_Sample.h" />
+    <ClInclude Include="Camera\Components\Component_Camera.h" />
+    <ClInclude Include="Camera\Components\Component_DebugCamera.h" />
+    <ClInclude Include="Camera\Components\Component_FreeLookCamera.h" />
+    <ClInclude Include="Camera\Components\Component_OrbitCamera.h" />
+    <ClInclude Include="Camera\Systems\WorldSystem_CameraManager.h" />
+    <ClInclude Include="Camera\Systems\EntitySystem_DebugCameraController.h" />
+    <ClInclude Include="Engine.h" />
+    <ClInclude Include="Entity\Components\Component_EntityCollection.h" />
+    <ClInclude Include="Entity\EntityLoadingContext.h" />
+    <ClInclude Include="Entity\EntityLog.h" />
+    <ClInclude Include="Entity\EntityWorldSettings.h" />
+    <ClInclude Include="Entity\EntityWorldType.h" />
+    <ClInclude Include="Entity\Systems\WorldSystem_EntityCollectionSpawner.h" />
+    <ClInclude Include="Input\GameInput.h" />
+    <ClInclude Include="Input\GameInputUpdaters.h" />
+    <ClInclude Include="Navmesh\Components\Component_NavmeshTester.h" />
+    <ClInclude Include="Physics\Components\Component_PhysicsTest.h" />
+    <ClInclude Include="Physics\Debug\PhysicsDebugRenderer.h" />
+    <ClInclude Include="Physics\Physics.h" />
+    <ClInclude Include="Physics\PhysicsMaterial.h" />
+    <ClInclude Include="Physics\PhysicsCollision.h" />
+    <ClInclude Include="Physics\PhysicsQuery.h" />
+    <ClInclude Include="Physics\ResourceLoaders\ResourceLoader_PhysicsMaterialDatabase.h" />
+    <ClInclude Include="Render\RenderingSystem.h" />
+    <ClInclude Include="Render\Settings\WorldSettings_Render.h" />
+    <ClInclude Include="Console\Console.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkarray.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkassert.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkbody.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkeffector.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkjoint.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkmath.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkmemory.h" />
+    <ClInclude Include="ThirdParty\RKIK\rksolver.h" />
+    <ClInclude Include="ThirdParty\RKIK\rktypes.h" />
+    <ClInclude Include="Volumes\Components\Component_Volumes.h" />
+    <ClInclude Include="Camera\DebugViews\DebugView_Camera.h" />
+    <ClInclude Include="Entity\DebugViews\DebugView_EntityWorld.h" />
+    <ClInclude Include="Input\Debug\DebugView_Input.h" />
+    <ClInclude Include="DebugViews\DebugView_Resource.h" />
+    <ClInclude Include="DebugViews\DebugView_System.h" />
+    <ClInclude Include="Entity\Entity.h" />
+    <ClInclude Include="Entity\EntityInitializationContext.h" />
+    <ClInclude Include="Entity\EntityComponent.h" />
+    <ClInclude Include="Entity\EntityDescriptors.h" />
+    <ClInclude Include="Entity\EntityIDs.h" />
+    <ClInclude Include="Entity\EntityMap.h" />
+    <ClInclude Include="Entity\EntitySpatialComponent.h" />
+    <ClInclude Include="Entity\EntitySystem.h" />
+    <ClInclude Include="Entity\EntityWorld.h" />
+    <ClInclude Include="DebugViews\DebugView.h" />
+    <ClInclude Include="Entity\EntityWorldManager.h" />
+    <ClInclude Include="Entity\EntityWorldSystem.h" />
+    <ClInclude Include="Entity\EntityWorldUpdateContext.h" />
+    <ClInclude Include="Navmesh\Components\Component_Navmesh.h" />
+    <ClInclude Include="Navmesh\Components\Component_NavmeshVolumes.h" />
+    <ClInclude Include="Navmesh\DebugViews\DebugView_Navmesh.h" />
+    <ClInclude Include="Navmesh\NavmeshData.h" />
+    <ClInclude Include="Navmesh\NavPower.h" />
+    <ClInclude Include="Navmesh\ResourceLoaders\ResourceLoader_Navmesh.h" />
+    <ClInclude Include="Navmesh\Systems\WorldSystem_Navmesh.h" />
+    <ClInclude Include="Physics\Components\Component_PhysicsBox.h" />
+    <ClInclude Include="Physics\Components\Component_PhysicsCapsule.h" />
+    <ClInclude Include="Physics\Components\Component_PhysicsCharacter.h" />
+    <ClInclude Include="Physics\Components\Component_PhysicsCollisionMesh.h" />
+    <ClInclude Include="Physics\Components\Component_PhysicsShape.h" />
+    <ClInclude Include="Physics\Components\Component_PhysicsSphere.h" />
+    <ClInclude Include="Physics\Debug\DebugView_Physics.h" />
+    <ClInclude Include="Physics\PhysicsCollisionMesh.h" />
+    <ClInclude Include="Physics\PhysicsRagdoll.h" />
+    <ClInclude Include="Physics\PhysicsWorld.h" />
+    <ClInclude Include="Physics\ResourceLoaders\ResourceLoader_PhysicsCollisionMesh.h" />
+    <ClInclude Include="Physics\ResourceLoaders\ResourceLoader_PhysicsRagdoll.h" />
+    <ClInclude Include="Physics\Systems\WorldSystem_Physics.h" />
+    <ClInclude Include="Player\Components\Component_Player.h" />
+    <ClInclude Include="Player\Components\Component_PlayerSpawn.h" />
+    <ClInclude Include="Player\Systems\WorldSystem_PlayerManager.h" />
+    <ClInclude Include="Render\Components\Component_EnvironmentMaps.h" />
+    <ClInclude Include="Render\Components\Component_Lights.h" />
+    <ClInclude Include="Render\Components\Component_RenderMesh.h" />
+    <ClInclude Include="Render\Components\Component_SkeletalMesh.h" />
+    <ClInclude Include="Render\Components\Component_StaticMesh.h" />
+    <ClInclude Include="Render\DebugViews\DebugView_Render.h" />
+    <ClInclude Include="Render\IRenderer.h" />
+    <ClInclude Include="Render\Material\RenderMaterial.h" />
+    <ClInclude Include="Render\Mesh\RenderMesh.h" />
+    <ClInclude Include="Render\Mesh\SkeletalMesh.h" />
+    <ClInclude Include="Render\Mesh\StaticMesh.h" />
+    <ClInclude Include="Render\RendererRegistry.h" />
+    <ClInclude Include="Render\Renderers\DebugRenderer.h" />
+    <ClInclude Include="Render\Renderers\DebugRenderStates.h" />
+    <ClInclude Include="Render\Renderers\ImguiRenderer.h" />
+    <ClInclude Include="Render\Renderers\WorldRenderer.h" />
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderMaterial.h" />
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderMesh.h" />
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderShader.h" />
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderTexture.h" />
+    <ClInclude Include="Render\Shaders\DebugShaders.h" />
+    <ClInclude Include="Render\Shaders\EngineShaders.h" />
+    <ClInclude Include="Render\Shaders\ImguiShaders.h" />
+    <ClInclude Include="Render\Systems\WorldSystem_Renderer.h" />
+    <ClInclude Include="Entity\ResourceLoaders\ResourceLoader_EntityCollection.h" />
+    <ClInclude Include="ToolsUI\EngineDebugUI.h" />
+    <ClInclude Include="ToolsUI\IDevelopmentToolsUI.h" />
+    <ClInclude Include="UpdateContext.h" />
+    <ClInclude Include="UpdateStage.h" />
+    <ClInclude Include="_Module\API.h" />
+    <ClInclude Include="_Module\EngineModule.h" />
+    <FxCompile Include="Render\Shaders\Engine\PS_LitPicking.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">WITH_PICKING</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">WITH_PICKING</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">WITH_PICKING</PreprocessorDefinitions>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\CS_PrecomputeDFG.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\PS_Empty.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\PS_Skybox.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\PS_Lit.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\VS_Cube.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\VS_StaticPrimitive.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\VS_SkinnedPrimitive.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Imgui\PS_imgui.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Imgui\VS_imgui.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\GS_DebugRendererPoints.hlsl">
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Geometry</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Geometry</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Geometry</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererPoints.hlsl">
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererPoints.hlsl">
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\GS_DebugRendererLines.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Geometry</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Geometry</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Geometry</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererLines.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererLines.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererText.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererText.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererTriangles.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Pixel</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererTriangles.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">5.0</ShaderModel>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">g_byteCode_%(Filename)</VariableName>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">Vertex</ShaderType>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <HeaderFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">%(DefiningProjectDirectory)%(RelativeDir)..\_AutoGenerated\%(Filename)_$(Platform)_$(Configuration).h</HeaderFileOutput>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">g_byteCode_%(Filename)</VariableName>
+      <VariableName Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">g_byteCode_%(Filename)</VariableName>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">$(IntDir)%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Shaders\DebugRenderer\DebugShaderCommon.hlsli" />
+    <None Include="Shaders\Engine\Common_Lit.hlsli" />
+    <None Include="ThirdParty\RKIK\rkarray.inl" />
+    <None Include="ThirdParty\RKIK\rkmath.inl" />
+    <None Include="ThirdParty\RKIK\rkmemory.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Base\Esoterica.Base.vcxproj">
+      <Project>{07414ba8-87a7-449b-8ab7-551254b57fb3}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

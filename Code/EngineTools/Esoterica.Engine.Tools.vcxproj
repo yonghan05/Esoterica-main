@@ -1,0 +1,340 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{821AFA79-DF18-4414-9775-E0C0F45BAD78}</ProjectGuid>
+    <ProjectName>Esoterica.Engine.Tools</ProjectName>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\PropertySheets\Esoterica.props" />
+    <Import Project="..\PropertySheets\FBXSDK.props" />
+    <Import Project="..\PropertySheets\MeshOptimizer.props" />
+    <Import Project="..\PropertySheets\ISPCTextureCompressor.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\PropertySheets\Esoterica.props" />
+    <Import Project="..\PropertySheets\FBXSDK.props" />
+    <Import Project="..\PropertySheets\MeshOptimizer.props" />
+    <Import Project="..\PropertySheets\ISPCTextureCompressor.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\PropertySheets\Esoterica.props" />
+    <Import Project="..\PropertySheets\FBXSDK.props" />
+    <Import Project="..\PropertySheets\MeshOptimizer.props" />
+    <Import Project="..\PropertySheets\ISPCTextureCompressor.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ItemGroup>
+    <ClCompile Include="Animation\Events\AnimationEventTracks.cpp" />
+    <ClCompile Include="Animation\Events\AnimationEventTimeline.cpp" />
+    <ClCompile Include="Animation\ResourceCompilers\ResourceCompiler_IKRig.cpp" />
+    <ClCompile Include="Animation\ResourceDescriptors\ResourceDescriptor_AnimationClip.cpp" />
+    <ClCompile Include="Animation\ResourceDescriptors\ResourceDescriptor_AnimationSkeleton.cpp" />
+    <ClCompile Include="Animation\ResourceEditors\ResourceEditor_IKRig.cpp" />
+    <ClCompile Include="Animation\ResourceOptionProviders\ResourcePickerOptionProvider_AnimationGraphVariation.cpp" />
+    <ClCompile Include="Animation\Shared\AnimationClipBrowser.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_TwoBoneIK.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Animation_ToolsGraph_UserContext.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_IK.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Blend2D.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_State.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_GlobalTransitions.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_EntryStates.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Transition.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_StateMachine.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Result.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Parameters.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_DataSlot.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_ChildGraph.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_ExternalGraph.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Animation_ToolsGraph_Compilation.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Animation_ToolsGraph_Definition.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Graphs\Animation_ToolsGraph_FlowGraph.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Graphs\Animation_ToolsGraph_StateMachineGraph.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Animation_ToolsGraph_Variations.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_AnimationClip.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Blend1D.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_BoneMasks.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Bools.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_CachedValues.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_ConstValues.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Events.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Floats.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_IDs.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Layers.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Pose.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Ragdolls.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_RootMotionOverride.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Selector.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_SpeedScale.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_StateConditions.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Targets.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Vectors.cpp" />
+    <ClCompile Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Warping.cpp" />
+    <ClCompile Include="Animation\ResourceCompilers\ResourceCompiler_AnimationClip.cpp" />
+    <ClCompile Include="Animation\ResourceCompilers\ResourceCompiler_AnimationGraph.cpp" />
+    <ClCompile Include="Animation\ResourceCompilers\ResourceCompiler_AnimationSkeleton.cpp" />
+    <ClCompile Include="Animation\ResourceEditors\ResourceEditor_AnimationClip.cpp" />
+    <ClCompile Include="Animation\ResourceEditors\ResourceEditor_AnimationGraph.cpp" />
+    <ClCompile Include="Animation\ResourceEditors\ResourceEditor_Skeleton.cpp" />
+    <ClCompile Include="Core\DataFileUtils.cpp" />
+    <ClCompile Include="Core\DialogManager.cpp" />
+    <ClCompile Include="Core\Test\Component_SerializationTest.cpp" />
+    <ClCompile Include="Core\Test\UITest.cpp" />
+    <ClCompile Include="Entity\ComponentVisualizer.cpp" />
+    <ClCompile Include="Entity\EntitySerializationTools.cpp" />
+    <ClCompile Include="Navmesh\ComponentVisualizers\ComponentVisualizer_NavmeshTester.cpp" />
+    <ClCompile Include="NodeGraph\NodeGraph_Comment.cpp" />
+    <ClCompile Include="Import\RawFileInspector.cpp" />
+    <ClCompile Include="Logging\Tools\EditorTool_SystemLog.cpp" />
+    <ClCompile Include="PropertyGrid\PropertyGridEditor.cpp" />
+    <ClCompile Include="PropertyGrid\PropertyGridTypeEditingRules.cpp" />
+    <ClCompile Include="NodeGraph\NodeGraph_UserContext.cpp" />
+    <ClCompile Include="Core\ToolsContext.cpp" />
+    <ClCompile Include="Entity\ResourceEditors\ResourceEditor_EntityEditor.cpp" />
+    <ClCompile Include="Entity\ResourceCompilers\ResourceCompiler_EntityCollection.cpp" />
+    <ClCompile Include="Entity\ResourceCompilers\ResourceCompiler_Map.cpp" />
+    <ClCompile Include="Entity\ResourceEditors\ResourceEditor_EntityCollectionEditor.cpp" />
+    <ClCompile Include="Entity\Tools\EditorTool_GamePreviewer.cpp" />
+    <ClCompile Include="Entity\ResourceEditors\ResourceEditor_MapEditor.cpp" />
+    <ClCompile Include="FileSystem\FileSystemWatcher.cpp" />
+    <ClCompile Include="Core\Dialogs.cpp" />
+    <ClCompile Include="Import\ImportedImage.cpp" />
+    <ClCompile Include="Navmesh\NavmeshGenerator.cpp" />
+    <ClCompile Include="Navmesh\NavmeshGeneratorDialog.cpp" />
+    <ClCompile Include="Navmesh\ResourceCompilers\ResourceCompiler_Navmesh.cpp" />
+    <ClCompile Include="Physics\PropertyGrid\PropertyGrid_PhysicsBodySettings.cpp" />
+    <ClCompile Include="Physics\PropertyGrid\PropertyGrid_Component_PhysicsCollision.cpp" />
+    <ClCompile Include="Physics\ResourceCompilers\ResourceCompiler_PhysicsCollisionMesh.cpp" />
+    <ClCompile Include="Physics\ResourceCompilers\ResourceCompiler_PhysicsMaterialDatabase.cpp" />
+    <ClCompile Include="Physics\ResourceCompilers\ResourceCompiler_PhysicsRagdoll.cpp" />
+    <ClCompile Include="Physics\ResourceEditors\ResourceEditor_CollisionMesh.cpp" />
+    <ClCompile Include="Physics\ResourceEditors\ResourceEditor_Ragdoll.cpp" />
+    <ClCompile Include="PropertyGrid\PropertyGrid.cpp" />
+    <ClCompile Include="Import\Formats\FBX.cpp" />
+    <ClCompile Include="Import\Formats\GLTF.cpp" />
+    <ClCompile Include="Render\ResourceCompilers\ResourceCompiler_RenderMaterial.cpp" />
+    <ClCompile Include="Render\ResourceCompilers\ResourceCompiler_RenderMesh.cpp" />
+    <ClCompile Include="Render\ResourceCompilers\ResourceCompiler_RenderShader.cpp" />
+    <ClCompile Include="Render\ResourceCompilers\ResourceCompiler_RenderTexture.cpp" />
+    <ClCompile Include="Render\ResourceEditors\ResourceEditor_Material.cpp" />
+    <ClCompile Include="Render\ResourceEditors\ResourceEditor_Mesh.cpp" />
+    <ClCompile Include="Render\ResourceEditors\ResourceEditor_Texture.cpp" />
+    <ClCompile Include="Resource\ResourceImportSettings.cpp" />
+    <ClCompile Include="Resource\Tools\EditorTool_ResourceBrowser.cpp" />
+    <ClCompile Include="Resource\Tools\EditorTool_ResourceImporter.cpp" />
+    <ClCompile Include="Resource\Tools\EditorTool_ResourceSystem.cpp" />
+    <ClCompile Include="Resource\ResourceCompiler.cpp" />
+    <ClCompile Include="Resource\ResourceCompilerRegistry.cpp" />
+    <ClCompile Include="Import\ImportedAnimation.cpp" />
+    <ClCompile Include="Import\Importer.cpp" />
+    <ClCompile Include="Import\ImportedMesh.cpp" />
+    <ClCompile Include="Import\ImportedSkeleton.cpp" />
+    <ClCompile Include="Resource\ResourceDescriptorCreator.cpp" />
+    <ClCompile Include="FileSystem\FileRegistry.cpp" />
+    <ClCompile Include="Widgets\Pickers.cpp" />
+    <ClCompile Include="Timeline\Timeline.cpp" />
+    <ClCompile Include="Timeline\TimelineEditor.cpp" />
+    <ClCompile Include="Core\UndoStack.cpp" />
+    <ClCompile Include="NodeGraph\NodeGraph_BaseGraph.cpp" />
+    <ClCompile Include="NodeGraph\NodeGraph_FlowGraph.cpp" />
+    <ClCompile Include="NodeGraph\NodeGraph_StateMachineGraph.cpp" />
+    <ClCompile Include="NodeGraph\NodeGraph_View.cpp" />
+    <ClCompile Include="Widgets\CurveEditor.cpp" />
+    <ClCompile Include="Widgets\TreeListView.cpp" />
+    <ClCompile Include="Core\EditorTool.cpp" />
+    <ClCompile Include="ThirdParty\delabella\delabella.cpp" />
+    <ClCompile Include="_Module\EngineToolsModule.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Animation\Events\AnimationEventTracks.h" />
+    <ClInclude Include="Animation\Events\AnimationEventTimeline.h" />
+    <ClInclude Include="Animation\ResourceCompilers\ResourceCompiler_IKRig.h" />
+    <ClInclude Include="Animation\ResourceDescriptors\ResourceDescriptor_IKRig.h" />
+    <ClInclude Include="Animation\ResourceEditors\ResourceEditor_IKRig.h" />
+    <ClInclude Include="Animation\Shared\AnimationClipBrowser.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_TwoBoneIK.h" />
+    <ClInclude Include="Animation\ToolsGraph\Animation_ToolsGraph_UserContext.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_IK.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Blend2D.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_State.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_GlobalTransitions.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_EntryStates.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Transition.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_StateMachine.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Result.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Parameters.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_DataSlot.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_ChildGraph.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_ExternalGraph.h" />
+    <ClInclude Include="Animation\ToolsGraph\Animation_ToolsGraph_Compilation.h" />
+    <ClInclude Include="Animation\ToolsGraph\Animation_ToolsGraph_Definition.h" />
+    <ClInclude Include="Animation\ToolsGraph\Graphs\Animation_ToolsGraph_FlowGraph.h" />
+    <ClInclude Include="Animation\ToolsGraph\Graphs\Animation_ToolsGraph_StateMachineGraph.h" />
+    <ClInclude Include="Animation\ToolsGraph\Animation_ToolsGraph_Variations.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_AnimationClip.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Blend1D.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_BoneMasks.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Bools.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_CachedValues.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_ConstValues.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Events.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Floats.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_IDs.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Layers.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Pose.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Ragdolls.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_RootMotionOverride.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Selector.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_SpeedScale.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_StateConditions.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Targets.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Vectors.h" />
+    <ClInclude Include="Animation\ToolsGraph\Nodes\Animation_ToolsGraphNode_Warping.h" />
+    <ClInclude Include="Animation\ResourceCompilers\ResourceCompiler_AnimationClip.h" />
+    <ClInclude Include="Animation\ResourceCompilers\ResourceCompiler_AnimationGraph.h" />
+    <ClInclude Include="Animation\ResourceCompilers\ResourceCompiler_AnimationSkeleton.h" />
+    <ClInclude Include="Animation\ResourceDescriptors\ResourceDescriptor_AnimationClip.h" />
+    <ClInclude Include="Animation\ResourceDescriptors\ResourceDescriptor_AnimationGraph.h" />
+    <ClInclude Include="Animation\ResourceDescriptors\ResourceDescriptor_AnimationSkeleton.h" />
+    <ClInclude Include="Animation\ResourceEditors\ResourceEditor_AnimationClip.h" />
+    <ClInclude Include="Animation\ResourceEditors\ResourceEditor_AnimationGraph.h" />
+    <ClInclude Include="Animation\ResourceEditors\ResourceEditor_Skeleton.h" />
+    <ClInclude Include="Core\CommonToolTypes.h" />
+    <ClInclude Include="Core\DataFileUtils.h" />
+    <ClInclude Include="Core\DialogManager.h" />
+    <ClInclude Include="Core\Test\Component_SerializationTest.h" />
+    <ClInclude Include="Core\Test\UITest.h" />
+    <ClInclude Include="Entity\ComponentVisualizer.h" />
+    <ClInclude Include="Entity\EntitySerializationTools.h" />
+    <ClInclude Include="Navmesh\ComponentVisualizers\ComponentVisualizer_NavmeshTester.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_Comment.h" />
+    <ClInclude Include="Import\RawFileInspector.h" />
+    <ClInclude Include="Logging\Tools\EditorTool_SystemLog.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_Style.h" />
+    <ClInclude Include="PropertyGrid\PropertyGridEditor.h" />
+    <ClInclude Include="PropertyGrid\PropertyGridTypeEditingRules.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_UserContext.h" />
+    <ClInclude Include="Entity\ResourceEditors\ResourceEditor_EntityEditor.h" />
+    <ClInclude Include="Entity\ResourceCompilers\ResourceCompiler_EntityCollection.h" />
+    <ClInclude Include="Entity\ResourceCompilers\ResourceCompiler_Map.h" />
+    <ClInclude Include="Entity\ResourceEditors\ResourceEditor_EntityCollectionEditor.h" />
+    <ClInclude Include="Entity\Tools\EditorTool_GamePreviewer.h" />
+    <ClInclude Include="Entity\ResourceEditors\ResourceEditor_MapEditor.h" />
+    <ClInclude Include="FileSystem\FileSystemWatcher.h" />
+    <ClInclude Include="Core\CategoryTree.h" />
+    <ClInclude Include="Core\Dialogs.h" />
+    <ClInclude Include="Import\ImportedImage.h" />
+    <ClInclude Include="Navmesh\NavmeshGenerator.h" />
+    <ClInclude Include="Navmesh\NavmeshGeneratorDialog.h" />
+    <ClInclude Include="Navmesh\ResourceCompilers\ResourceCompiler_Navmesh.h" />
+    <ClInclude Include="Physics\ResourceCompilers\ResourceCompiler_PhysicsCollisionMesh.h" />
+    <ClInclude Include="Physics\ResourceCompilers\ResourceCompiler_PhysicsMaterialDatabase.h" />
+    <ClInclude Include="Physics\ResourceCompilers\ResourceCompiler_PhysicsRagdoll.h" />
+    <ClInclude Include="Physics\ResourceDescriptors\ResourceDescriptor_PhysicsCollisionMesh.h" />
+    <ClInclude Include="Physics\ResourceDescriptors\ResourceDescriptor_PhysicsMaterialDatabase.h" />
+    <ClInclude Include="Physics\ResourceDescriptors\ResourceDescriptor_PhysicsRagdoll.h" />
+    <ClInclude Include="Physics\ResourceEditors\ResourceEditor_CollisionMesh.h" />
+    <ClInclude Include="Physics\ResourceEditors\ResourceEditor_Ragdoll.h" />
+    <ClInclude Include="PropertyGrid\PropertyGrid.h" />
+    <ClInclude Include="Import\Formats\FBX.h" />
+    <ClInclude Include="Import\Formats\GLTF.h" />
+    <ClInclude Include="Render\ResourceCompilers\ResourceCompiler_RenderMaterial.h" />
+    <ClInclude Include="Render\ResourceCompilers\ResourceCompiler_RenderMesh.h" />
+    <ClInclude Include="Render\ResourceCompilers\ResourceCompiler_RenderShader.h" />
+    <ClInclude Include="Render\ResourceCompilers\ResourceCompiler_RenderTexture.h" />
+    <ClInclude Include="Render\ResourceDescriptors\ResourceDescriptor_RenderMaterial.h" />
+    <ClInclude Include="Render\ResourceDescriptors\ResourceDescriptor_RenderMesh.h" />
+    <ClInclude Include="Render\ResourceDescriptors\ResourceDescriptor_RenderShader.h" />
+    <ClInclude Include="Render\ResourceDescriptors\ResourceDescriptor_RenderTexture.h" />
+    <ClInclude Include="Render\ResourceEditors\ResourceEditor_Material.h" />
+    <ClInclude Include="Render\ResourceEditors\ResourceEditor_Mesh.h" />
+    <ClInclude Include="Render\ResourceEditors\ResourceEditor_Texture.h" />
+    <ClInclude Include="Resource\ResourceImportSettings.h" />
+    <ClInclude Include="Resource\Tools\EditorTool_ResourceBrowser.h" />
+    <ClInclude Include="Resource\Tools\EditorTool_ResourceImporter.h" />
+    <ClInclude Include="Resource\Tools\EditorTool_ResourceSystem.h" />
+    <ClInclude Include="Resource\ResourceCompiler.h" />
+    <ClInclude Include="Resource\ResourceCompilerRegistry.h" />
+    <ClInclude Include="Resource\ResourceDescriptor.h" />
+    <ClInclude Include="Import\ImportedAnimation.h" />
+    <ClInclude Include="Import\ImportedData.h" />
+    <ClInclude Include="Import\Importer.h" />
+    <ClInclude Include="Import\ImportedMesh.h" />
+    <ClInclude Include="Import\ImportedSkeleton.h" />
+    <ClInclude Include="Resource\ResourceDescriptorCreator.h" />
+    <ClInclude Include="FileSystem\FileRegistry.h" />
+    <ClInclude Include="Widgets\Pickers.h" />
+    <ClInclude Include="ThirdParty\cgltf\cgltf.h" />
+    <ClInclude Include="ThirdParty\cgltf\cgltf_write.h" />
+    <ClInclude Include="ThirdParty\delabella\delabella.h" />
+    <ClInclude Include="ThirdParty\delabella\predicates.h" />
+    <ClInclude Include="ThirdParty\subprocess\subprocess.h" />
+    <ClInclude Include="Timeline\Timeline.h" />
+    <ClInclude Include="Timeline\TimelineEditor.h" />
+    <ClInclude Include="Core\ToolsContext.h" />
+    <ClInclude Include="Core\UndoStack.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_BaseGraph.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_DrawingContext.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_FlowGraph.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_StateMachineGraph.h" />
+    <ClInclude Include="NodeGraph\NodeGraph_View.h" />
+    <ClInclude Include="Widgets\CurveEditor.h" />
+    <ClInclude Include="Widgets\TreeListView.h" />
+    <ClInclude Include="Core\EditorTool.h" />
+    <ClInclude Include="_Module\API.h" />
+    <ClInclude Include="_Module\EngineToolsModule.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Engine\Esoterica.Engine.Runtime.vcxproj">
+      <Project>{2cfadbdc-ee40-4484-94d0-62a90206209e}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Base\Esoterica.Base.vcxproj">
+      <Project>{07414ba8-87a7-449b-8ab7-551254b57fb3}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Core\ToolsEmbeddedResources.inl" />
+  </ItemGroup>
+</Project>

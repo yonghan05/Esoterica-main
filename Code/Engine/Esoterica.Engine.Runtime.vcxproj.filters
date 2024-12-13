@@ -1,0 +1,1178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="Physics\PhysicsQuery.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\PhysicsMaterial.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Physics.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\PhysicsCollisionMesh.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\PhysicsRagdoll.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\PhysicsWorld.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Debug\PhysicsDebugRenderer.cpp">
+      <Filter>Physics\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Debug\DebugView_Physics.cpp">
+      <Filter>Physics\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Components\Component_PhysicsBox.cpp">
+      <Filter>Physics\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Components\Component_PhysicsCapsule.cpp">
+      <Filter>Physics\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Components\Component_PhysicsCharacter.cpp">
+      <Filter>Physics\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Components\Component_PhysicsCollisionMesh.cpp">
+      <Filter>Physics\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Components\Component_PhysicsShape.cpp">
+      <Filter>Physics\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Components\Component_PhysicsSphere.cpp">
+      <Filter>Physics\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\ResourceLoaders\ResourceLoader_PhysicsMaterialDatabase.cpp">
+      <Filter>Physics\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\ResourceLoaders\ResourceLoader_PhysicsCollisionMesh.cpp">
+      <Filter>Physics\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\ResourceLoaders\ResourceLoader_PhysicsRagdoll.cpp">
+      <Filter>Physics\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Physics\Systems\WorldSystem_Physics.cpp">
+      <Filter>Physics\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationBoneMask.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationClip.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationEvent.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationFrameTime.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationPose.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationRootMotion.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationSkeleton.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationSyncTrack.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\AnimationTarget.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Recording.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Context.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Controller.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_SampledEvents.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Instance.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Node.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_Definition.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_RootMotionDebugger.cpp">
+      <Filter>Animation\Graph</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TargetWarp.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SimulatedRagdoll.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ChildGraph.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ExternalGraph.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_AnimationClip.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend1D.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_BoneMasks.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Bools.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_CachedValues.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ConstValues.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Events.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Floats.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IDs.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Layers.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Parameters.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Passthrough.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Pose.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_PoweredRagdoll.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_RootMotionOverride.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Selector.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SpeedScale.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_State.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateConditions.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateMachine.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Targets.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Transition.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Vectors.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_OrientationWarp.cpp">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Events\AnimationEvent_Transition.cpp">
+      <Filter>Animation\Events</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Events\AnimationEvent_Foot.cpp">
+      <Filter>Animation\Events</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Events\AnimationEvent_Warp.cpp">
+      <Filter>Animation\Events</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Animation_TaskSerializer.cpp">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Animation_Task.cpp">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Animation_TaskPosePool.cpp">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Animation_TaskSystem.cpp">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_Blend.cpp">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_CachedPose.cpp">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_DefaultPose.cpp">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_Ragdoll.cpp">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_Sample.cpp">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Systems\EntitySystem_Animation.cpp">
+      <Filter>Animation\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Systems\WorldSystem_Animation.cpp">
+      <Filter>Animation\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\DebugViews\DebugView_Animation.cpp">
+      <Filter>Animation\DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Components\Component_AnimationClipPlayer.cpp">
+      <Filter>Animation\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Components\Component_AnimationGraph.cpp">
+      <Filter>Animation\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_AnimationClip.cpp">
+      <Filter>Animation\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_AnimationGraph.cpp">
+      <Filter>Animation\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_AnimationSkeleton.cpp">
+      <Filter>Animation\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityLog.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityIDs.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\Entity.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityComponent.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityDescriptors.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityMap.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntitySpatialComponent.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityWorld.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityWorldManager.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityWorldSystem.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\EntityWorldUpdateContext.cpp">
+      <Filter>Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\DebugViews\DebugView_EntityWorld.cpp">
+      <Filter>Entity\DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity\ResourceLoaders\ResourceLoader_EntityCollection.cpp">
+      <Filter>Entity\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="AI\Systems\WorldSystem_AIManager.cpp">
+      <Filter>AI\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Player\Systems\WorldSystem_PlayerManager.cpp">
+      <Filter>Player\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera\Systems\WorldSystem_CameraManager.cpp">
+      <Filter>Camera\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera\Systems\EntitySystem_DebugCameraController.cpp">
+      <Filter>Camera\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera\Components\Component_Camera.cpp">
+      <Filter>Camera\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera\Components\Component_DebugCamera.cpp">
+      <Filter>Camera\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera\Components\Component_FreeLookCamera.cpp">
+      <Filter>Camera\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera\Components\Component_OrbitCamera.cpp">
+      <Filter>Camera\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera\DebugViews\DebugView_Camera.cpp">
+      <Filter>Camera\DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\RendererRegistry.cpp">
+      <Filter>Render</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Mesh\RenderMesh.cpp">
+      <Filter>Render\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Mesh\SkeletalMesh.cpp">
+      <Filter>Render\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Mesh\StaticMesh.cpp">
+      <Filter>Render\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Systems\WorldSystem_Renderer.cpp">
+      <Filter>Render\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Material\RenderMaterial.cpp">
+      <Filter>Render\Material</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Renderers\DebugRenderer.cpp">
+      <Filter>Render\Renderers</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Renderers\DebugRenderStates.cpp">
+      <Filter>Render\Renderers</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Renderers\ImguiRenderer.cpp">
+      <Filter>Render\Renderers</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Renderers\WorldRenderer.cpp">
+      <Filter>Render\Renderers</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Components\Component_RenderMesh.cpp">
+      <Filter>Render\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Components\Component_SkeletalMesh.cpp">
+      <Filter>Render\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\Components\Component_StaticMesh.cpp">
+      <Filter>Render\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\DebugViews\DebugView_Render.cpp">
+      <Filter>Render\DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderMaterial.cpp">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderMesh.cpp">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderShader.cpp">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Render\ResourceLoaders\ResourceLoader_RenderTexture.cpp">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Navmesh\NavmeshData.cpp">
+      <Filter>Navmesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Navmesh\NavPower.cpp">
+      <Filter>Navmesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Navmesh\Systems\WorldSystem_Navmesh.cpp">
+      <Filter>Navmesh\Systems</Filter>
+    </ClCompile>
+    <ClCompile Include="Navmesh\DebugViews\DebugView_Navmesh.cpp">
+      <Filter>Navmesh\DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="Navmesh\ResourceLoaders\ResourceLoader_Navmesh.cpp">
+      <Filter>Navmesh\ResourceLoaders</Filter>
+    </ClCompile>
+    <ClCompile Include="Volumes\Components\Component_Volumes.cpp">
+      <Filter>Volumes\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolsUI\EngineDebugUI.cpp">
+      <Filter>ToolsUI</Filter>
+    </ClCompile>
+    <ClCompile Include="_Module\EngineModule.cpp">
+      <Filter>_Module</Filter>
+    </ClCompile>
+    <ClCompile Include="Input\Debug\DebugView_Input.cpp">
+      <Filter>DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugViews\DebugView_Resource.cpp">
+      <Filter>DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugViews\DebugView_System.cpp">
+      <Filter>DebugViews</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend2D.cpp" />
+    <ClCompile Include="Entity\Systems\WorldSystem_EntityCollectionSpawner.cpp" />
+    <ClCompile Include="Animation\AnimationBlender.cpp" />
+    <ClCompile Include="DebugViews\DebugView.cpp" />
+    <ClCompile Include="Animation\AnimationDebug.cpp" />
+    <ClCompile Include="Console\Console.cpp" />
+    <ClCompile Include="Animation\Graph\Animation_RuntimeGraph_ValueTypes.cpp" />
+    <ClCompile Include="Animation\ResourceLoaders\ResourceLoader_IKRig.cpp" />
+    <ClCompile Include="Animation\IK\IKRig.cpp" />
+    <ClCompile Include="ThirdParty\RKIK\rkmath.cpp" />
+    <ClCompile Include="ThirdParty\RKIK\rksolver.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IK.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_IK.cpp" />
+    <ClCompile Include="Input\GameInputUpdaters.cpp" />
+    <ClCompile Include="Input\GameInput.cpp" />
+    <ClCompile Include="Engine.cpp" />
+    <ClCompile Include="Render\RenderingSystem.cpp" />
+    <ClCompile Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TwoBoneIK.cpp" />
+    <ClCompile Include="Animation\TaskSystem\Tasks\Animation_Task_TwoBoneIK.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="UpdateContext.h" />
+    <ClInclude Include="UpdateStage.h" />
+    <ClInclude Include="Physics\PhysicsQuery.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\PhysicsMaterial.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\PhysicsCollision.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Physics.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\PhysicsCollisionMesh.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\PhysicsRagdoll.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\PhysicsWorld.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Debug\PhysicsDebugRenderer.h">
+      <Filter>Physics\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Debug\DebugView_Physics.h">
+      <Filter>Physics\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Components\Component_PhysicsTest.h">
+      <Filter>Physics\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Components\Component_PhysicsBox.h">
+      <Filter>Physics\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Components\Component_PhysicsCapsule.h">
+      <Filter>Physics\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Components\Component_PhysicsCharacter.h">
+      <Filter>Physics\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Components\Component_PhysicsCollisionMesh.h">
+      <Filter>Physics\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Components\Component_PhysicsShape.h">
+      <Filter>Physics\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Components\Component_PhysicsSphere.h">
+      <Filter>Physics\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\ResourceLoaders\ResourceLoader_PhysicsMaterialDatabase.h">
+      <Filter>Physics\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\ResourceLoaders\ResourceLoader_PhysicsCollisionMesh.h">
+      <Filter>Physics\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\ResourceLoaders\ResourceLoader_PhysicsRagdoll.h">
+      <Filter>Physics\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Physics\Systems\WorldSystem_Physics.h">
+      <Filter>Physics\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationBlender.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationBoneMask.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationClip.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationEvent.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationFrameTime.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationPose.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationRootMotion.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationSkeleton.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationSyncTrack.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\AnimationTarget.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Recording.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Context.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Controller.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_SampledEvents.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Instance.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Node.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_Definition.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_RootMotionDebugger.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_DataSet.h">
+      <Filter>Animation\Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TargetWarp.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SimulatedRagdoll.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ChildGraph.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ExternalGraph.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_AnimationClip.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend1D.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_BoneMasks.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Bools.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_CachedValues.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_ConstValues.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Events.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Floats.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IDs.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Layers.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Parameters.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Passthrough.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Pose.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_PoweredRagdoll.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_RootMotionOverride.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Selector.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_SpeedScale.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_State.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateConditions.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_StateMachine.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Targets.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Transition.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Vectors.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_OrientationWarp.h">
+      <Filter>Animation\Graph\Nodes</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Events\AnimationEvent_RootMotion.h">
+      <Filter>Animation\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Events\AnimationEvent_Transition.h">
+      <Filter>Animation\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Events\AnimationEvent_Ragdoll.h">
+      <Filter>Animation\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Events\AnimationEvent_Foot.h">
+      <Filter>Animation\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Events\AnimationEvent_ID.h">
+      <Filter>Animation\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Events\AnimationEvent_Warp.h">
+      <Filter>Animation\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Animation_TaskSerializer.h">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Animation_Task.h">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Animation_TaskPosePool.h">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Animation_TaskSystem.h">
+      <Filter>Animation\TaskSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_Blend.h">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_CachedPose.h">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_DefaultPose.h">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_Ragdoll.h">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_Sample.h">
+      <Filter>Animation\TaskSystem\Tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Systems\EntitySystem_Animation.h">
+      <Filter>Animation\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Systems\WorldSystem_Animation.h">
+      <Filter>Animation\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\DebugViews\DebugView_Animation.h">
+      <Filter>Animation\DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Components\Component_AnimationClipPlayer.h">
+      <Filter>Animation\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Components\Component_AnimationGraph.h">
+      <Filter>Animation\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_AnimationClip.h">
+      <Filter>Animation\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_AnimationGraph.h">
+      <Filter>Animation\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_AnimationSkeleton.h">
+      <Filter>Animation\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityWorldType.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityLog.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\Entity.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityInitializationContext.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityComponent.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityDescriptors.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityIDs.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityMap.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntitySpatialComponent.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntitySystem.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityWorld.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugViews\DebugView.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityWorldManager.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityWorldSystem.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\EntityWorldUpdateContext.h">
+      <Filter>Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\DebugViews\DebugView_EntityWorld.h">
+      <Filter>Entity\DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="Entity\ResourceLoaders\ResourceLoader_EntityCollection.h">
+      <Filter>Entity\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="AI\Systems\WorldSystem_AIManager.h">
+      <Filter>AI\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="AI\Components\Component_AI.h">
+      <Filter>AI\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="AI\Components\Component_AISpawn.h">
+      <Filter>AI\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Player\Systems\WorldSystem_PlayerManager.h">
+      <Filter>Player\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Player\Components\Component_Player.h">
+      <Filter>Player\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Player\Components\Component_PlayerSpawn.h">
+      <Filter>Player\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera\Systems\WorldSystem_CameraManager.h">
+      <Filter>Camera\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera\Systems\EntitySystem_DebugCameraController.h">
+      <Filter>Camera\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera\Components\Component_Camera.h">
+      <Filter>Camera\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera\Components\Component_DebugCamera.h">
+      <Filter>Camera\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera\Components\Component_FreeLookCamera.h">
+      <Filter>Camera\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera\Components\Component_OrbitCamera.h">
+      <Filter>Camera\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera\DebugViews\DebugView_Camera.h">
+      <Filter>Camera\DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\IRenderer.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\RendererRegistry.h">
+      <Filter>Render</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Mesh\RenderMesh.h">
+      <Filter>Render\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Mesh\SkeletalMesh.h">
+      <Filter>Render\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Mesh\StaticMesh.h">
+      <Filter>Render\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Systems\WorldSystem_Renderer.h">
+      <Filter>Render\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Shaders\DebugShaders.h">
+      <Filter>Render\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Shaders\EngineShaders.h">
+      <Filter>Render\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Shaders\ImguiShaders.h">
+      <Filter>Render\Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Material\RenderMaterial.h">
+      <Filter>Render\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Renderers\DebugRenderer.h">
+      <Filter>Render\Renderers</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Renderers\DebugRenderStates.h">
+      <Filter>Render\Renderers</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Renderers\ImguiRenderer.h">
+      <Filter>Render\Renderers</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Renderers\WorldRenderer.h">
+      <Filter>Render\Renderers</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Components\Component_EnvironmentMaps.h">
+      <Filter>Render\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Components\Component_Lights.h">
+      <Filter>Render\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Components\Component_RenderMesh.h">
+      <Filter>Render\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Components\Component_SkeletalMesh.h">
+      <Filter>Render\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\Components\Component_StaticMesh.h">
+      <Filter>Render\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\DebugViews\DebugView_Render.h">
+      <Filter>Render\DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderMaterial.h">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderMesh.h">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderShader.h">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Render\ResourceLoaders\ResourceLoader_RenderTexture.h">
+      <Filter>Render\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Navmesh\NavmeshData.h">
+      <Filter>Navmesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Navmesh\NavPower.h">
+      <Filter>Navmesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Navmesh\Systems\WorldSystem_Navmesh.h">
+      <Filter>Navmesh\Systems</Filter>
+    </ClInclude>
+    <ClInclude Include="Navmesh\DebugViews\DebugView_Navmesh.h">
+      <Filter>Navmesh\DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="Navmesh\Components\Component_Navmesh.h">
+      <Filter>Navmesh\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Navmesh\Components\Component_NavmeshVolumes.h">
+      <Filter>Navmesh\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Navmesh\ResourceLoaders\ResourceLoader_Navmesh.h">
+      <Filter>Navmesh\ResourceLoaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Volumes\Components\Component_Volumes.h">
+      <Filter>Volumes\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolsUI\EngineDebugUI.h">
+      <Filter>ToolsUI</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolsUI\IDevelopmentToolsUI.h">
+      <Filter>ToolsUI</Filter>
+    </ClInclude>
+    <ClInclude Include="_Module\API.h">
+      <Filter>_Module</Filter>
+    </ClInclude>
+    <ClInclude Include="_Module\EngineModule.h">
+      <Filter>_Module</Filter>
+    </ClInclude>
+    <ClInclude Include="Input\Debug\DebugView_Input.h">
+      <Filter>DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugViews\DebugView_Resource.h">
+      <Filter>DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugViews\DebugView_System.h">
+      <Filter>DebugViews</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_Blend2D.h" />
+    <ClInclude Include="Entity\Components\Component_EntityCollection.h" />
+    <ClInclude Include="Entity\Systems\WorldSystem_EntityCollectionSpawner.h" />
+    <ClInclude Include="Animation\Events\AnimationEvent_SnapToFrame.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_LayerData.h" />
+    <ClInclude Include="Animation\AnimationDebug.h" />
+    <ClInclude Include="Input\GameInput.h" />
+    <ClInclude Include="Entity\EntityWorldSettings.h" />
+    <ClInclude Include="Render\Settings\WorldSettings_Render.h" />
+    <ClInclude Include="Console\Console.h" />
+    <ClInclude Include="Animation\Graph\Animation_RuntimeGraph_ValueTypes.h" />
+    <ClInclude Include="Animation\IK\IKRig.h" />
+    <ClInclude Include="Animation\ResourceLoaders\ResourceLoader_IKRig.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkarray.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkassert.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkbody.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkeffector.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkjoint.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkmath.h" />
+    <ClInclude Include="ThirdParty\RKIK\rkmemory.h" />
+    <ClInclude Include="ThirdParty\RKIK\rksolver.h" />
+    <ClInclude Include="ThirdParty\RKIK\rktypes.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_IK.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_IK.h" />
+    <ClInclude Include="Input\GameInputUpdaters.h" />
+    <ClInclude Include="Entity\EntityLoadingContext.h" />
+    <ClInclude Include="Engine.h" />
+    <ClInclude Include="Render\RenderingSystem.h" />
+    <ClInclude Include="Navmesh\Components\Component_NavmeshTester.h" />
+    <ClInclude Include="Animation\Graph\Nodes\Animation_RuntimeGraphNode_TwoBoneIK.h" />
+    <ClInclude Include="Animation\TaskSystem\Tasks\Animation_Task_TwoBoneIK.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Render\Shaders\Imgui\PS_imgui.hlsl">
+      <Filter>Render\Shaders\Imgui</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Imgui\VS_imgui.hlsl">
+      <Filter>Render\Shaders\Imgui</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\PS_LitPicking.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\CS_PrecomputeDFG.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\PS_Empty.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\PS_Skybox.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\PS_Lit.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\VS_Cube.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\VS_StaticPrimitive.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\Engine\VS_SkinnedPrimitive.hlsl">
+      <Filter>Render\Shaders\Engine</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\GS_DebugRendererPoints.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererPoints.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererPoints.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\GS_DebugRendererLines.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererLines.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererLines.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererText.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererText.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\PS_DebugRendererTriangles.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+    <FxCompile Include="Render\Shaders\DebugRenderer\VS_DebugRendererTriangles.hlsl">
+      <Filter>Render\Shaders\DebugRenderer</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Shaders\Engine\Common_Lit.hlsli">
+      <Filter>Shaders\Engine</Filter>
+    </None>
+    <None Include="Shaders\DebugRenderer\DebugShaderCommon.hlsli">
+      <Filter>Shaders\DebugRenderer</Filter>
+    </None>
+    <None Include="ThirdParty\RKIK\rkarray.inl" />
+    <None Include="ThirdParty\RKIK\rkmath.inl" />
+    <None Include="ThirdParty\RKIK\rkmemory.inl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Physics">
+      <UniqueIdentifier>{d68f17e7-df4d-437c-b120-aa228eeba41b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Debug">
+      <UniqueIdentifier>{ec2006c4-9736-48e2-910e-ee90bb011900}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Components">
+      <UniqueIdentifier>{4766a17a-bdcb-42f2-a1af-7c9db961802d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\ResourceLoaders">
+      <UniqueIdentifier>{1163d221-bf08-4416-b3c2-1dc7a1089e72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Systems">
+      <UniqueIdentifier>{e746e227-94c5-4dc9-9702-7cfa65884c10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation">
+      <UniqueIdentifier>{886b4116-97f2-4f27-8d29-dd0650329d18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\Graph">
+      <UniqueIdentifier>{26cce045-f53f-45ae-8926-7342b0da39b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\Graph\Nodes">
+      <UniqueIdentifier>{3aaa86dc-3e4c-4f79-83ce-c96242e0a806}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\Events">
+      <UniqueIdentifier>{2d163553-b5f8-4721-a4e1-6e6bf8b41c49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\TaskSystem">
+      <UniqueIdentifier>{ea902861-29a8-47d8-a3e2-a2133a464a22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\TaskSystem\Tasks">
+      <UniqueIdentifier>{6acf64f4-2590-46a8-892f-7c45655ea787}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\Systems">
+      <UniqueIdentifier>{863205b3-3380-4ecf-88af-f3e196220d93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\DebugViews">
+      <UniqueIdentifier>{1acb1b91-d271-4aa2-8f4f-add62f8791eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\Components">
+      <UniqueIdentifier>{8703003a-ce5d-45d5-85c9-0145d2eaa223}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Animation\ResourceLoaders">
+      <UniqueIdentifier>{2e170e64-b32e-4b3f-8b36-a8d53abc885f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entity">
+      <UniqueIdentifier>{2bc4e007-0bb1-4c7e-a9c0-92e3d17b590f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entity\DebugViews">
+      <UniqueIdentifier>{17fd11c8-4e61-487c-af98-7673f53f1dd5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entity\ResourceLoaders">
+      <UniqueIdentifier>{df8fd656-a987-470d-9573-177026e0c6ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI">
+      <UniqueIdentifier>{3e286023-27c0-41e3-b2f0-5eb52a0e9c43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI\Systems">
+      <UniqueIdentifier>{f76ac352-0459-403b-9505-af1d5324c5ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI\Components">
+      <UniqueIdentifier>{355a17c3-c205-4457-9a52-8cf7ac88a246}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Math">
+      <UniqueIdentifier>{c9432ca3-5c68-4341-bbd4-24ec207cdc9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Player">
+      <UniqueIdentifier>{1dfa29b6-004e-4450-b39a-cb9a1964e673}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Player\Systems">
+      <UniqueIdentifier>{1aa3f817-bb70-475c-9ed2-f327ede9d8b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Player\Components">
+      <UniqueIdentifier>{f7d00c96-860c-4dff-9aec-fef19def1d17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Camera">
+      <UniqueIdentifier>{7c55ca1c-8185-4e98-8ef6-58bd806aae26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Camera\Systems">
+      <UniqueIdentifier>{00473708-8425-4076-bb00-5b84a5ff0ff6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Camera\Components">
+      <UniqueIdentifier>{a68c20bb-51bc-496b-954d-6a81ce6e8b3a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Camera\DebugViews">
+      <UniqueIdentifier>{070931ca-a232-484f-b64f-81d56769f4e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render">
+      <UniqueIdentifier>{9da0b777-9167-4cc1-952d-cdd008d2f11e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Mesh">
+      <UniqueIdentifier>{339e05f5-b5a4-4f67-93a2-3182ab88c45c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Systems">
+      <UniqueIdentifier>{fa09d20b-a753-4fe3-adb6-7b9809256f14}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Shaders">
+      <UniqueIdentifier>{f583145d-c41a-44e6-adde-f1b17296f4b1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Shaders\Imgui">
+      <UniqueIdentifier>{6ac0456f-79f5-4c2a-9856-4aac119a0e3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Shaders\Engine">
+      <UniqueIdentifier>{5edb4e5e-86cc-4ead-92e7-40c9e9e13ef5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Shaders\DebugRenderer">
+      <UniqueIdentifier>{75dcd6b9-c8d5-4075-aa40-5294eec0bab0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Material">
+      <UniqueIdentifier>{65618b69-a87f-48a4-9661-7d30d0921b9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Renderers">
+      <UniqueIdentifier>{f729758a-6678-41f4-8750-5af744f0aef1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\Components">
+      <UniqueIdentifier>{c9295358-4beb-498e-86ad-70ff08fac085}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\DebugViews">
+      <UniqueIdentifier>{16e33f9d-6d98-426e-bcf8-2b755fb6aa1a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Render\ResourceLoaders">
+      <UniqueIdentifier>{0556c061-ddbb-44e7-ad94-a3b8e0da5f1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Navmesh">
+      <UniqueIdentifier>{a23ff3f0-0531-473b-ad52-43ce0ccd7594}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Navmesh\Systems">
+      <UniqueIdentifier>{78dd177c-31e7-404d-aa53-3803a0230f9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Navmesh\DebugViews">
+      <UniqueIdentifier>{d14781b0-a805-4524-8afa-10f13d34750e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Navmesh\Components">
+      <UniqueIdentifier>{4c022cdb-a5c0-4f7a-9b8c-25413c56ebb5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Navmesh\ResourceLoaders">
+      <UniqueIdentifier>{c25be2cc-a37e-4ba0-bd6c-6538fb423182}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{61f092e3-ae21-4a5d-a641-8870cfa546f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\Engine">
+      <UniqueIdentifier>{5a355f1f-fa97-4cdc-9706-e9c83fa3fa27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\DebugRenderer">
+      <UniqueIdentifier>{60f4d339-ca13-4b3c-b83b-cdf66da117f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Volumes">
+      <UniqueIdentifier>{92e7ebc3-db76-4185-a90c-e0dc7f9bcce0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Volumes\Components">
+      <UniqueIdentifier>{a4523505-14a1-4002-98e3-d5d17f00714c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ToolsUI">
+      <UniqueIdentifier>{16097bbe-8924-4105-972a-0e0a57114de4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Module">
+      <UniqueIdentifier>{d76b4440-891e-4e1f-a66a-141d285b8646}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Module\_AutoGenerated">
+      <UniqueIdentifier>{7e3a2f2d-98eb-4595-af04-fef7bcca6ef0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DebugViews">
+      <UniqueIdentifier>{10469199-72b4-4a38-a5fe-08b379920c72}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

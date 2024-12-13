@@ -1,0 +1,6 @@
+<Type TypeID="EE::Physics::PhysicsMaterialDatabaseResourceDescriptor" Version="0">
+  <Property ID="m_materialLibraries">
+    <Property Index="0" Value="data://physics/basicmaterials.pml" />
+    <Property Index="1" Value="data://physics/terrainmaterials.pml" />
+  </Property>
+</Type>

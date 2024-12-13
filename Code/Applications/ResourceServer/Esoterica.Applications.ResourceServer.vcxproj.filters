@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="ResourceServer.cpp" />
+    <ClCompile Include="ResourceServerApplication.cpp" />
+    <ClCompile Include="ResourceServerUI.cpp" />
+    <ClCompile Include="ResourceServerContext.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ResourceServerApplication.h" />
+    <ClInclude Include="ResourceServerUI.h" />
+    <ClInclude Include="ResourceCompilationRequest.h" />
+    <ClInclude Include="ResourceServer.h" />
+    <ClInclude Include="Resources\Resource.h">
+      <Filter>Resources</Filter>
+    </ClInclude>
+    <ClInclude Include="ResourceServerContext.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\ResourceServerBusyOverlay.ico">
+      <Filter>Resources</Filter>
+    </Image>
+    <Image Include="Resources\ResourceServer.ico">
+      <Filter>Resources</Filter>
+    </Image>
+    <Image Include="Resources\TrayIconBusy.ico">
+      <Filter>Resources</Filter>
+    </Image>
+    <Image Include="Resources\TrayIconBusy.png">
+      <Filter>Resources</Filter>
+    </Image>
+    <Image Include="Resources\TrayIconIdle.ico">
+      <Filter>Resources</Filter>
+    </Image>
+    <Image Include="Resources\TrayIconIdle.png">
+      <Filter>Resources</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{b4ecc04b-4314-4fb3-8461-5ad6e155d99a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resources\Esoterica.Applications.ResourceServer.rc">
+      <Filter>Resources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>
